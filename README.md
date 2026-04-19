@@ -105,7 +105,7 @@ jupyter notebook notebooks/exploration.ipynb
 
 ## 👤 Auteur
 
-**Chenouf** — Projet réalisé dans le cadre d'une formation Data Science
+**Chenouf** — Projet personel
 
 ---
 *Données publiques issues du contrôle sanitaire réglementaire — Ministère des Solidarités et de la Santé*
